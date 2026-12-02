@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090817">
+  <meta name="description" content="ZENIT STORE — produtos personalizados e colecionáveis do Zenit FC.">
+  <title>ZENIT STORE | Produtos oficiais Zenit FC</title>
+  <style>
+    :root{--bg:#080714;--panel:#121126;--panel2:#191735;--white:#f7f7ff;--muted:#b8b5d2;--cyan:#21cfff;--purple:#a42cff;--pink:#f02fba;--orange:#ff8b22}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at 50% -20%,#25205a 0,transparent 45%),var(--bg);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none} .wrap{width:min(1160px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#080714eF;border-bottom:1px solid #ffffff18;backdrop-filter:blur(14px)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:950;letter-spacing:.08em}.brand img{width:54px;height:54px;object-fit:contain;border-radius:50%}.brand span{font-size:1.15rem}.brand b{color:var(--cyan)}
+    nav{display:flex;gap:24px;color:var(--muted);font-size:.92rem}nav a:hover{color:white}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:12px;background:linear-gradient(110deg,var(--purple),#315cff);font-weight:850;border:1px solid #ffffff28;box-shadow:0 8px 28px #6e35ff35;transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.13)}.btn.secondary{background:#ffffff0b;box-shadow:none}
+    .hero{padding:48px 0 58px}.hero-box{min-height:420px;border:1px solid #ffffff22;border-radius:26px;overflow:hidden;position:relative;background:#10102a}
+    .hero-box:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080714f2 0%,#080714d9 38%,#08071428 100%),url('assets/hero-zenit.png') center/cover}
+    .hero-content{position:relative;max-width:600px;padding:68px 6%}.eyebrow{color:var(--cyan);font-weight:900;letter-spacing:.22em;font-size:.75rem}
+    h1{font-size:clamp(2.6rem,6vw,5rem);line-height:.98;margin:15px 0 18px;font-weight:1000;letter-spacing:-.055em}h1 span{background:linear-gradient(90deg,#fff 5%,#9feaff 35%,#c77aff 70%,#ff9b35);background-clip:text;color:transparent}
+    .hero p{color:#d0cde4;line-height:1.7;font-size:1.05rem;max-width:490px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0 58px}.strip div{padding:18px;border:1px solid #ffffff16;border-radius:16px;background:#ffffff08}.strip strong{display:block;font-size:1rem}.strip small{color:var(--muted)}
+    section{padding:28px 0 55px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.section-head h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:8px 0 0;letter-spacing:-.04em}.section-head p{color:var(--muted);margin:0}
+    .filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}.filter{cursor:pointer;border:1px solid #ffffff22;color:#d9d6ef;background:#ffffff08;padding:9px 14px;border-radius:999px;font-weight:750}.filter.active,.filter:hover{background:#762cff44;border-color:#a35cff;color:white}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(160deg,#191735,#0e0d20);border:1px solid #ffffff18;border-radius:19px;overflow:hidden;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#9e64ff88;box-shadow:0 16px 45px #6a37ff20}
+    .photo{height:235px;background:#11102a;display:grid;place-items:center;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;transition:.3s}.card:hover .photo img{transform:scale(1.04)}
+    .card-body{padding:18px}.tag{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);font-weight:900}.card h3{margin:8px 0;font-size:1.22rem}.card p{margin:0 0 17px;color:var(--muted);font-size:.91rem;line-height:1.5}.card-foot{display:flex;justify-content:space-between;align-items:center;gap:12px}.price{font-size:1.1rem;font-weight:900}.price small{display:block;color:var(--muted);font-size:.7rem;font-weight:500}
+    .order{padding:44px 0 65px}.order-box{border:1px solid #8f55ff66;border-radius:24px;padding:34px;background:radial-gradient(circle at 100% 0,#5424a455,transparent 40%),#141128;display:flex;justify-content:space-between;align-items:center;gap:24px}.order h2{font-size:2rem;margin:8px 0}.order p{color:var(--muted);line-height:1.6;max-width:600px}
+    footer{border-top:1px solid #ffffff18;padding:28px 0;color:var(--muted);font-size:.85rem}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}.notice{font-size:.76rem;color:#aaa5c7;margin-top:10px}
+    @media(max-width:800px){nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}.hero-content{padding:55px 7%}.hero-box:before{background:linear-gradient(90deg,#080714f5 0%,#080714d9 65%,#08071470 100%),url('assets/hero-zenit.png') center/cover}.strip{grid-template-columns:1fr}.order-box{display:block}}
+    @media(max-width:540px){.grid{grid-template-columns:1fr}.photo{height:250px}.nav{height:68px}.brand img{width:45px;height:45px}.brand span{font-size:1rem}.hero{padding-top:22px}.hero-box{min-height:470px}.hero-content{padding-top:52px}.section-head{display:block}.section-head p{margin-top:8px}.footer-row{display:block}.footer-row span{display:block;margin-top:8px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio"><img src="assets/logo-zenit.webp" alt="Escudo Zenit FC"><span>ZENIT <b>STORE</b></span></a>
+    <nav><a href="#produtos">Produtos</a><a href="#sobre">Sobre a loja</a><a href="#pedidos">Como pedir</a></nav>
+    <a class="btn secondary" href="#produtos">Ver catálogo ↗</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap" id="inicio">
+    <div class="hero-box">
+      <div class="hero-content">
+        <div class="eyebrow">MERCHANDISE • COLECIONÁVEIS • ZENIT FC</div>
+        <h1>VISTA AS CORES.<br><span>VIVA O ZENIT.</span></h1>
+        <p>Produtos personalizados para quem carrega a estrela do Zenit FC. Peças especiais, acessórios gamer e colecionáveis feitos para a nossa comunidade.</p>
+        <div class="hero-actions"><a class="btn" href="#produtos">Explorar produtos <b>→</b></a><a class="btn secondary" href="#sobre">Conheça a loja</a></div>
+      </div>
+    </div>
+    <div class="strip">
+      <div><strong>⭐ Identidade Zenit</strong><small>Design inspirado no escudo do time</small></div>
+      <div><strong>🖨️ Feito sob encomenda</strong><small>Peças personalizadas em impressão 3D</small></div>
+      <div><strong>💬 Pedido pelo WhatsApp</strong><small>Converse com a equipe para consultar valores</small></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="produtos">
+    <div class="section-head"><div><div class="eyebrow">CATÁLOGO OFICIAL</div><h2>Escolha seu próximo item</h2></div><p>Produtos demonstrativos — consulte disponibilidade.</p></div>
+    <div class="filters">
+      <button class="filter active" data-filter="todos">Todos</button>
+      <button class="filter" data-filter="decoracao">Decoração</button>
+      <button class="filter" data-filter="acessorios">Acessórios</button>
+      <button class="filter" data-filter="colecionaveis">Colecionáveis</button>
+    </div>
+    <div class="grid" id="productGrid">
+      <article class="card" data-category="decoracao">
+        <div class="photo"><img src="assets/luminaria-led.png" alt="Conceito de luminária Zenit FC"></div>
+        <div class="card-body"><div class="tag">Decoração • LED</div><h3>Logo de mesa com LED</h3><p>Escudo em camadas com iluminação azul e roxa. Ideal para setup gamer.</p><div class="card-foot"><div class="price">Sob consulta<small>Preço a confirmar</small></div><button class="btn order-btn" data-product="Logo de mesa com LED">Pedir</button></div></div>
+      </article>
+      <article class="card" data-category="decoracao">
+        <div class="photo"><img src="assets/placa-mesa.png" alt="Plaquinha de mesa Zenit FC"></div>
+        <div class="card-body"><div class="tag">Decoração • Mesa</div><h3>Plaquinha de mesa</h3><p>Escudo em alto-relevo com base personalizada para seu espaço.</p><div class="card-foot"><div class="price">Sob consulta<small>Preço a confirmar</small></div><button class="btn order-btn" data-product="Plaquinha de mesa">Pedir</button></div></div>
+      </article>
+      <article class="card" data-category="colecionaveis">
+        <div class="photo"><img src="assets/mascote.png" alt="Mascote colecionável inspirado no Zenit"></div>
+        <div class="card-body"><div class="tag">Colecionáveis</div><h3>Mascote Zenit</h3><p>Peça colecionável inspirada no universo gamer e nas cores do time.</p><div class="card-foot"><div class="price">Sob consulta<small>Preço a confirmar</small></div><button class="btn order-btn" data-product="Mascote Zenit">Pedir</button></div></div>
+      </article>
+      <article class="card" data-category="acessorios">
+        <div class="photo"><img src="assets/hero-zenit.png" alt="Acessórios personalizados Zenit Store"></div>
+        <div class="card-body"><div class="tag">Acessórios</div><h3>Chaveiro do escudo</h3><p>Uma versão compacta do símbolo do Zenit para levar com você.</p><div class="card-foot"><div class="price">Sob consulta<small>Preço a confirmar</small></div><button class="btn order-btn" data-product="Chaveiro do escudo">Pedir</button></div></div>
+      </article>
+      <article class="card" data-category="colecionaveis">
+        <div class="photo"><img src="assets/placa-mesa.png" alt="Produto colecionável Zenit FC"></div>
+        <div class="card-body"><div class="tag">Colecionáveis</div><h3>Moeda de colecionador</h3><p>Medalha temática com estrela em relevo e acabamento multicolorido.</p><div class="card-foot"><div class="price">Sob consulta<small>Preço a confirmar</small></div><button class="btn order-btn" data-product="Moeda de colecionador">Pedir</button></div></div>
+      </article>
+      <article class="card" data-category="acessorios">
+        <div class="photo"><img src="assets/hero-zenit.png" alt="Produtos personalizados Zenit FC"></div>
+        <div class="card-body"><div class="tag">Acessórios • Gamer</div><h3>Suporte gamer</h3><p>Suporte para headset, controle ou celular com detalhes do time.</p><div class="card-foot"><div class="price">Sob consulta<small>Preço a confirmar</small></div><button class="btn order-btn" data-product="Suporte gamer">Pedir</button></div></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap order" id="sobre">
+    <div class="order-box"><div><div class="eyebrow">MAIS QUE UM TIME</div><h2>Uma estrela. Uma comunidade.</h2><p>A ZENIT STORE reúne produtos personalizados para jogadores e torcedores. Estamos começando com uma seleção de conceitos e novas peças serão adicionadas ao catálogo.</p></div><img src="assets/logo-zenit.webp" alt="" style="width:min(170px,30%);height:auto;filter:drop-shadow(0 0 22px #7a39ff88)"></div>
+  </section>
+  <section class="wrap" id="pedidos">
+    <div class="order-box"><div><div class="eyebrow">FAÇA SEU PEDIDO</div><h2>Curtiu algum produto?</h2><p>Clique em “Pedir” no produto desejado e envie sua mensagem pelo WhatsApp. Confirmaremos preço, prazo, personalização e disponibilidade.</p></div><a class="btn" id="generalWhats" href="#" target="_blank" rel="noopener">Falar no WhatsApp ↗</a></div>
+    <p class="notice">Os produtos e imagens desta versão são demonstrativos. Valores, estoque, prazos e especificações devem ser confirmados antes da venda.</p>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><strong>⭐ ZENIT STORE</strong><span>© <span id="year"></span> Zenit FC • Feito para a nossa comunidade.</span></div></footer>
+<script>
+  // CONFIGURAÇÃO: substitua pelo número do WhatsApp com código do país + DDD.
+  // Exemplo Brasil: 5511999999999 (somente números, sem +, espaços ou traços).
+  const WHATSAPP_NUMBER = "55DDNUMEROAQUI";
+
+  function whatsappLink(product) {
+    const msg = product
+      ? `Olá! Tenho interesse no produto "${product}" da ZENIT STORE. Pode me passar preço, prazo e opções de personalização?`
+      : "Olá! Vim pelo site da ZENIT STORE e gostaria de conhecer os produtos.";
+    return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+  }
+  document.querySelectorAll(".order-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (WHATSAPP_NUMBER.includes("DDNUMERO")) {
+        alert("Antes de receber pedidos, configure o número do WhatsApp no arquivo index.html (procure WHATSAPP_NUMBER).");
+        return;
+      }
+      window.open(whatsappLink(btn.dataset.product), "_blank", "noopener");
+    });
+  });
+  document.getElementById("generalWhats").addEventListener("click", e => {
+    if (WHATSAPP_NUMBER.includes("DDNUMERO")) {
+      e.preventDefault();
+      alert("Configure primeiro o número do WhatsApp no arquivo index.html (procure WHATSAPP_NUMBER).");
+    } else {
+      e.currentTarget.href = whatsappLink("");
+    }
+  });
+  document.querySelectorAll(".filter").forEach(button => {
+    button.addEventListener("click", () => {
+      document.querySelectorAll(".filter").forEach(b => b.classList.remove("active"));
+      button.classList.add("active");
+      const selected = button.dataset.filter;
+      document.querySelectorAll(".card").forEach(card => {
+        card.style.display = selected === "todos" || card.dataset.category === selected ? "" : "none";
+      });
+    });
+  });
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
